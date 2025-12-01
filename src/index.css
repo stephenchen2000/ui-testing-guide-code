@@ -154,7 +154,7 @@ textarea {
   height: 0.85em;
   transform: translate3d(-50%, -50%, 0);
   background: transparent;
-  box-shadow: #2cc5d2 0 0 0 1px inset;
+  box-shadow: #1e90ff 0 0 0 1px inset;
   content: "";
   display: block;
 }
@@ -163,7 +163,7 @@ textarea {
   font-size: 16px;
   line-height: 24px;
   box-shadow: none;
-  color: #2cc5d2;
+  color: #1e90ff;
   margin-top: -1px;
   font-family: "percolate";
   font-style: normal;
@@ -200,7 +200,7 @@ textarea {
 
 .input-symbol input:focus + [class^="icon-"],
 .input-symbol input:focus + [class*=" icon-"] {
-  color: #2cc5d2;
+  color: #1e90ff;
 }
 
 .input-symbol [class^="icon-"],
@@ -345,7 +345,7 @@ textarea {
 }
 
 .pin-button:hover {
-  color: #2cc5d2;
+  color: #1e90ff;
 }
 .pin-button:focus {
   outline-color: transparent;
@@ -356,11 +356,11 @@ textarea {
 }
 
 .list-item.TASK_PINNED .icon-star {
-  color: #2cc5d2;
+  color: #1e90ff;
 }
 
 .list-item.TASK_PINNED .icon-bell {
-  color: #2cc5d2;
+  color: #1e90ff;
 }
 
 .list-item.TASK_ARCHIVED input[type="text"] {
@@ -445,7 +445,7 @@ textarea {
 .wrapper-message [class*=" icon-"] {
   font-size: 48px;
   line-height: 56px;
-  color: #2cc5d2;
+  color: #1e90ff;
   display: block;
 }
 

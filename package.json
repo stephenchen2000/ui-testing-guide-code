@@ -22,7 +22,8 @@
     "build-storybook": "storybook build",
     "init-msw": "msw init public/",
     "test-storybook": "test-storybook",
-    "test-cypress": "cypress run"
+    "test-cypress": "cypress run",
+    "chromatic": "npx chromatic --project-token=chpt_3e825c2de49345a"
   },
   "dependencies": {
     "react": "^18.2.0",
